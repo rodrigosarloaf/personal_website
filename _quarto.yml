@@ -4,7 +4,7 @@ project:
 website:
   title: "Rodrigo Sarlo"
   description: "Personal website of Rodrigo Sarlo, PhD student in Electrical Engineering at PUC-Rio focusing on Time Series Forecasting."
-  site-url: "https://rodrigosarloaf.netlify.app"
+  site-url: "https://rodrigosarloaf.com"
   google-analytics: "G-LMQSJQ8YCL"
   open-graph: true
   navbar:
