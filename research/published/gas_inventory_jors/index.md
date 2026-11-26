@@ -2,7 +2,7 @@
 author: Rodrigo Sarlo, Cristiano Fernandes, Denis Borenstein
 date: 2025-11-26
 title: Score-driven models for inventory control of intermittent demand
-description: Journal of the Operational Research Society
+description: Journal of the Operational Research Society, 77 (12), 3357-3372
 doi: 10.1080/01605682.2025.2589912
 page-layout: article
 title-block:
